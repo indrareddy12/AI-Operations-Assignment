@@ -2,7 +2,7 @@
 
 A Google Sheets + Google Apps Script operational system designed to track recurring daily, 7-day, 15-day, and 30-day tasks across a 3–4 member operations team with single-point completion, manager visibility/acknowledgement, same-day alerts, and leadership escalation.
 
-**Live Working Google Sheet:** https://docs.google.com/spreadsheets/d/13taYWrG0c3a9NtGH39QEopvQC4_9dNyJAgdAjtPWWiY/edit  
+**Live Working Google Sheet:** https://docs.google.com/spreadsheets/d/13taYWrG0c3a9NtGH39QEopvQC4_9dNyJAgdAjtPWWiY/edit?usp=sharing  
 *(All 8 verification test cases passed live inside the `Test_Results` tab.)*
 
 ---
